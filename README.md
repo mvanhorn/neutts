@@ -79,7 +79,7 @@ We include benchmarks on four devices: Galaxy A25 5G, AMD Ryzen 9HX 370, iMac M4
 
 1. **Install NeuTTS**
 
-   - Python 3.10-3.14 is supported. On Python 3.14, `llama-cpp-python` may need to build from source.
+   - Python 3.10-3.14 is supported. On supported platforms, prebuilt `llama-cpp-python` wheels are available through its official wheel indexes. Installing from PyPI alone may require building from source.
 
    ```bash
    pip install neutts
